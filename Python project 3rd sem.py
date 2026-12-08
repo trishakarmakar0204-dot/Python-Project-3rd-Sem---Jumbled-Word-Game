@@ -11,10 +11,13 @@ score2 = 0
 current_player="Player1"
 print("\n==========Let's Play the Jumbled Word Game==========")
 flag=0
+word_order=r.sample(range(10),10)
+
 while True:
-        index=r.randint(0,9)
-        if flag==count:
+        if flag==count*2:
             break
+
+        index=word_order[flag]
         if current_player=="Player1":
             print(f"{p1}'s turn")
         else:
@@ -42,7 +45,7 @@ while True:
         print("**Score Board**")
         print(p1,":",score1,"*")
         print(p2,":",score2,"*\n")
-        flag+=0.5
+        flag+=1
 print("\n====== ☠️ Game Over ☠️ ======")
 print(p1,"Score is: ",score1)
 print(p2,"Score is: ",score2)
