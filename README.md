@@ -4,7 +4,7 @@ We have created a simple two-player **Jumbled Word Game** developed using only P
 
 ### ✨ Features
 - Two-player gameplay with custom player names.
-- Randomly generated jumbled words.
+- Randomly generated jumbled words(Without repetition).
 - +1 point for every correct guess.
 - Live scoreboard after each turn.
 - Maximum of 5 rounds(each).
