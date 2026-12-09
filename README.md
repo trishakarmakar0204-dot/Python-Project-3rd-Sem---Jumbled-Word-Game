@@ -74,14 +74,17 @@ SAMPLE OUTPUT 2 (If quit the Game)- https://github.com/trishakarmakar0204-dot/Py
 
 *Python Lab Mini Project | 3rd Semester*
 
-Acknowledgement
+## 🙏 Acknowledgement
 
-We express our sincere gratitude to our Lab Instructor MR. KINGSUK MAJUMDAR  for providing us with the opportunity to develop this Python Mini Project.
+We express our sincere gratitude to our Lab Instructor, **Mr. Kingsuk Majumdar**, for providing us with the opportunity to develop this Python Mini Project.
+
 This project helped us understand fundamental Python programming concepts and apply them in developing an interactive game.
 
-We also thank all our team members for their participation and cooperation throughout the development of this project.
+We also thank all our team members for their active participation, valuable contributions, and cooperation throughout the development of this project.
 
-Project: Jumbled Word Game
-Subject: Python Lab Mini Project
-Semester: 3rd Semester
-Institution: Dr. B. C. Roy Engineering College, Durgapur
+### 📌 Project Details
+
+- **Project:** Jumbled Word Game
+- **Subject:** Python Lab Mini Project
+- **Semester:** 3rd Semester
+- **Institution:** Dr. B. C. Roy Engineering College, Durgapur
