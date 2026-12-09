@@ -55,6 +55,7 @@ S18: Display the final scores.
 S19: Compare the scores and announce the winner or tie.
 
 S20: End.
+
 🚀 ## Logic Flowchart
 
 flowchart TD
