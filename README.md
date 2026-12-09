@@ -55,18 +55,15 @@ S20: End.
 - **Language:** Python 3
 - **Module:** Random
 
-###📸 Sample Output
-
 ## 📸 Sample Output
 
 ### Sample Output 1 – Normal Game Execution
 
-![Sample Output 1](SAMPLE%20OUTPUT_1.png)
+![Sample Output 1](SAMPLE%20OUTPUT%201.png)
 
 ### Sample Output 2 – Quitting the Game
 
 ![Sample Output 2 - Quit](SAMPLE%20OUTPUT%202%28QUIT%29.png)
-
 ### 👥 Project Contributors
 
 **Dr. B. C. Roy Engineering College, Durgapur**
