@@ -170,6 +170,6 @@ We also thank all our team members for their active participation, valuable cont
 ### 📌 Project Details
 
 - **Project:** Jumbled Word Game
-- **Subject:** Python Lab Mini Project
+- **Subject:** Python Laboratory Mini Project
 - **Semester:** 3rd Semester
 - **Institution:** Dr. B. C. Roy Engineering College, Durgapur
