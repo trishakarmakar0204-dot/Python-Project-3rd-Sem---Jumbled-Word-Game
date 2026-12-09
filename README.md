@@ -1,5 +1,5 @@
 # 🎮 Jumbled Word Game – Python Lab Mini Project
-> **🐍 Language:** Python 3 &nbsp;|&nbsp; **✅ Status:** Completed &nbsp;|&nbsp; **🎓 Semester:** 3rd Semester &nbsp;|&nbsp; **🏛️ Institution:** BCREC, Durgapur  &nbsp;|&nbsp; **[View detail Wiki page](https://github.com/trishakarmakar0204-dot/Python-Project-3rd-Sem---Jumbled-Word-Game.wiki.git)**
+> **🐍 Language:** Python 3 &nbsp;|&nbsp; **✅ Status:** Completed &nbsp;|&nbsp; **🎓 Semester:** 3rd Sem &nbsp;|&nbsp; **🏛️ Institution:** BCREC, Durgapur  &nbsp;|&nbsp; **[View detail Wiki page](https://github.com/trishakarmakar0204-dot/Python-Project-3rd-Sem---Jumbled-Word-Game/wiki)**
 
 We have created a simple two-player **Jumbled Word Game** developed using only Python as part of our 3rd Semester mini project. Players take turns guessing the correct word from a randomly shuffled arrangement of letters. Each correct answer earns **1 point**, and the wrong answer cost no points and the player with the highest score wins!
 
