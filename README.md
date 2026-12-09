@@ -58,7 +58,8 @@ S20: End.
 ###📸 Sample Output
 
 ### Sample Output
-Check the Project output here- https://github.com/trishakarmakar0204-dot/Python-Project-3rd-Sem---Jumbled-Word-Game/blob/e9d75d662e9c39a234a2d2e67ee399d88e844742/SAMPLE%20OUTPUT%201.jpg
+SAMPLE OUTPUT 1- https://github.com/trishakarmakar0204-dot/Python-Project-3rd-Sem---Jumbled-Word-Game/blob/ced9a289798dc4cee8920c6209f9093716aa9e30/SAMPLE%20OUTPUT%201.png 
+SAMPLE OUTPUT 2 (If quit the Game)- https://github.com/trishakarmakar0204-dot/Python-Project-3rd-Sem---Jumbled-Word-Game/blob/ced9a289798dc4cee8920c6209f9093716aa9e30/SAMPLE%20OUTPUT%202(QUIT).png
 
 ### 👥 Project Contributors
 
