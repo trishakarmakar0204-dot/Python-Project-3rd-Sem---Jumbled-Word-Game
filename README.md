@@ -74,7 +74,7 @@ flowchart TD
     I -- Yes --> M[Display final scores]
     I -- No --> J{Guess correct?}
     J -- Yes --> K[Award 1 point]
-    J -- No --> L[Display correct answer]
+    J -- No --> L[Award 0 points]
     K --> N[Switch player and update scoreboard]
     L --> N
     N --> O{All turns completed?}
@@ -85,6 +85,7 @@ flowchart TD
 ```
 
 ---
+
 ### 🛠️ Technologies Used
 - **Language:** Python 3
 - **Module:** Random
