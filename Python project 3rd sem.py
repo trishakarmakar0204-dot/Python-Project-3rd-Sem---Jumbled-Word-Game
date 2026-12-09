@@ -3,7 +3,6 @@ p1=input("Enter the 1st player name: ")
 p2=input("Enter the 2nd player name: ")
 print("Maximum number of rounds is 5.")
 count=int(input("Enter the number of rounds you want to play(1-5): "))
-
 while count<1 or count>5:
     print("Invalid input! Please enter a number between 1 and 5.")
     count=int(input("Enter the number of rounds you want to play: "))
@@ -16,11 +15,9 @@ current_player="Player1"
 print("\n==========Let's Play the Jumbled Word Game==========")
 flag=0
 word_order=r.sample(range(10),10)
-
 while True:
         if flag==count*2:
             break
-
         index=word_order[flag]
         if current_player=="Player1":
             print(f"{p1}'s turn")
