@@ -10,6 +10,11 @@ We have created a simple two-player **Jumbled Word Game** developed using only P
 - Maximum of 5 rounds(each).
 - Option to quit the game at any time.
 - Automatic winner or tie announcement.
+
+1. Problem Statement
+
+Create a jumbled word game. The player should guess the original word. It should be a two players game with provision to calculate the score of each player. Game should be stopped only if one of the players quit the game and not for the wrong answer. At the end of the game, the player with the higher score will be the winner.
+
 ### 🧩 Algorithm
 S1: Start.
 
