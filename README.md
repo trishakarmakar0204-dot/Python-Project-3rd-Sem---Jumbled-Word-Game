@@ -16,13 +16,10 @@ We have created a simple two-player **Jumbled Word Game** developed using only P
 - **Module:** Random
 
 ###📸 Sample Output
-## 📸 Sample Output
 
-### Sample Output 1
-![Sample Output 1](SAMPLE_OUTPUT_1.png)
+### Sample Output
+![Sample Output 1](SAMPLE_OUTPUT_1.jpg)
 
-### Sample Output 2
-![Sample Output 2](SAMPLE_OUTPUT_2.png)
 
 ### 👥 Project Contributors
 
