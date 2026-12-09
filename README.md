@@ -18,7 +18,7 @@ We have created a simple two-player **Jumbled Word Game** developed using only P
 ###📸 Sample Output
 
 ### Sample Output
-![Sample Output 1](SAMPLE_OUTPUT_1.jpg)
+![Sample Output 1](SAMPLE OUTPUT 1.jpg)
 
 
 ### 👥 Project Contributors
