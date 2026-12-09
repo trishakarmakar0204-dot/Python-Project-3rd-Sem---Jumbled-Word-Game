@@ -158,6 +158,10 @@ Implement a high-score system.
 
 Store previous game results in a file.
 
+## Code
+
+**[View detailed Wiki page](https://colab.research.google.com/github/trishakarmakar0204-dot/Python-Project-3rd-Sem---Jumbled-Word-Game/blob/main/Jumbled_Word_Game.ipynb)**
+
 
 ## 🙏 Acknowledgement
 
