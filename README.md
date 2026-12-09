@@ -130,6 +130,36 @@ flowchart TD
 
 All team members participated in the project development process and are expected to understand the complete implementation.
 
+
+## Limitations and Future Scope
+
+## Limitations
+
+The game currently supports only two players.
+
+The word collection is predefined.
+
+The game uses a text-based interface.
+
+Each player gets one guess per turn.
+
+The program does not save scores permanently.
+
+## Future Scope
+
+Introduce a graphical user interface (GUI).
+
+Add more words and different difficulty levels.
+
+Introduce additional players.
+
+Add a timer for each turn.
+
+Implement a high-score system.
+
+Store previous game results in a file.
+
+
 ## 🙏 Acknowledgement
 
 We express our sincere gratitude to our Lab Instructor, **Mr. Kingsuk Majumdar**, for providing us with the opportunity to develop this Python Mini Project.
