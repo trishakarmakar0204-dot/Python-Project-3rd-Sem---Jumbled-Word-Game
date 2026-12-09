@@ -117,7 +117,7 @@ flowchart TD
 
 All team members participated in the project development process and are expected to understand the complete implementation.
 
-## Testing and Validation
+## ✅Testing and Validation
 
 The project was tested using the following test cases to verify its functionality and ensure proper execution.
 
@@ -130,9 +130,9 @@ The project was tested using the following test cases to verify its functionalit
 | 5 | Complete all selected rounds | Display final scores and announce winner or tie. | Tested |
 
 
-## Limitations and Future Scope
+## 📈Limitations and Future Scope
 
-## Limitations
+## ⚠️Limitations
 
 The game currently supports only two players.
 
@@ -144,7 +144,7 @@ Each player gets one guess per turn.
 
 The program does not save scores permanently.
 
-## Future Scope
+## 🚀Future Scope
 
 Introduce a graphical user interface (GUI).
 
