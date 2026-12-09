@@ -2,7 +2,7 @@
 
 We have created a simple two-player **Jumbled Word Game** developed using only Python as part of our 3rd Semester mini project. Players take turns guessing the correct word from a randomly shuffled arrangement of letters. Each correct answer earns **1 point**, and the wrong answer cost no points and the player with the highest score wins!
 
-###❓Problem Statement
+### ❓Problem Statement
 
 Create a jumbled word game. The player should guess the original word. It should be a two players game with provision to calculate the score of each player. Game should be stopped only if one of the players quit the game and not for the wrong answer. At the end of the game, the player with the higher score will be the winner.
 
