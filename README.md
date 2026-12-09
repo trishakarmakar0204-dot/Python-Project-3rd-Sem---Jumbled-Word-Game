@@ -57,9 +57,15 @@ S20: End.
 
 ###📸 Sample Output
 
-### Sample Output
-SAMPLE OUTPUT 1- https://github.com/trishakarmakar0204-dot/Python-Project-3rd-Sem---Jumbled-Word-Game/blob/ced9a289798dc4cee8920c6209f9093716aa9e30/SAMPLE%20OUTPUT%201.png 
-SAMPLE OUTPUT 2 (If quit the Game)- https://github.com/trishakarmakar0204-dot/Python-Project-3rd-Sem---Jumbled-Word-Game/blob/ced9a289798dc4cee8920c6209f9093716aa9e30/SAMPLE%20OUTPUT%202(QUIT).png
+## 📸 Sample Output
+
+### Sample Output 1 – Normal Game Execution
+
+![Sample Output 1](SAMPLE%20OUTPUT_1.png)
+
+### Sample Output 2 – Quitting the Game
+
+![Sample Output 2 - Quit](SAMPLE%20OUTPUT%202%28QUIT%29.png)
 
 ### 👥 Project Contributors
 
